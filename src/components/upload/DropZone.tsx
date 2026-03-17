@@ -10,6 +10,19 @@ const WARN_SIZE_BYTES = 10 * 1024 * 1024
 
 const SAMPLE_CSV_URL = '/sample-data/sample.csv'
 
+const ACCEPTED_TYPES = '.csv,.xlsx,.xls,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel'
+
+function isAcceptedFile(file: File): boolean {
+  return (
+    file.name.endsWith('.csv') ||
+    file.name.endsWith('.xlsx') ||
+    file.name.endsWith('.xls') ||
+    file.type === 'text/csv' ||
+    file.type === 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' ||
+    file.type === 'application/vnd.ms-excel'
+  )
+}
+
 export function DropZone() {
   const { setRawData, setParseError, setIsParsing, isParsing, parseError } = useAppStore()
   const [isDragging, setIsDragging] = useState(false)
@@ -38,7 +51,7 @@ export function DropZone() {
     }
     worker.onerror = () => {
       worker.terminate()
-      setParseError('Failed to parse CSV. Please check the file format.')
+      setParseError('Failed to parse file. Please check the file format.')
     }
   }, [setRawData, setParseError, setIsParsing])
 
@@ -46,8 +59,13 @@ export function DropZone() {
     e.preventDefault()
     setIsDragging(false)
     const file = e.dataTransfer.files[0]
-    if (file) parseFile(file)
-  }, [parseFile])
+    if (!file) return
+    if (!isAcceptedFile(file)) {
+      setParseError('Unsupported file type. Please upload a .csv, .xlsx, or .xls file.')
+      return
+    }
+    parseFile(file)
+  }, [parseFile, setParseError])
 
   const onFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0]
@@ -87,7 +105,7 @@ export function DropZone() {
         role="button"
         tabIndex={0}
         onKeyDown={(e) => e.key === 'Enter' && inputRef.current?.click()}
-        aria-label="Upload CSV file"
+        aria-label="Upload CSV or XLSX file"
         className={cn(
           'relative flex flex-col items-center justify-center gap-4 w-full max-w-lg',
           'rounded-2xl border-2 border-dashed p-12 cursor-pointer transition-all duration-200',
@@ -100,7 +118,7 @@ export function DropZone() {
         <input
           ref={inputRef}
           type="file"
-          accept=".csv,text/csv"
+          accept={ACCEPTED_TYPES}
           className="sr-only"
           onChange={onFileChange}
           aria-hidden="true"
@@ -109,7 +127,7 @@ export function DropZone() {
         {isParsing ? (
           <>
             <Loader2 className="w-12 h-12 text-[hsl(var(--primary))] animate-spin" />
-            <p className="text-sm text-[hsl(var(--muted-foreground))]">Parsing CSV…</p>
+            <p className="text-sm text-[hsl(var(--muted-foreground))]">Parsing file…</p>
           </>
         ) : (
           <>
@@ -117,9 +135,9 @@ export function DropZone() {
               <Upload className="w-8 h-8 text-[hsl(var(--primary))]" />
             </div>
             <div className="text-center">
-              <p className="font-semibold text-base">Drop your CSV file here</p>
+              <p className="font-semibold text-base">Drop your file here</p>
               <p className="text-sm text-[hsl(var(--muted-foreground))] mt-1">
-                or click to browse — up to 50 MB
+                CSV, XLSX, or XLS — up to 50 MB
               </p>
             </div>
           </>
