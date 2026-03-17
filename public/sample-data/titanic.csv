@@ -1,0 +1,101 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Fare,Embarked
+1,0,3,"Braund, Mr. Owen Harris",male,22,1,0,7.25,S
+2,1,1,"Cumings, Mrs. John Bradley",female,38,1,0,71.28,C
+3,1,3,"Heikkinen, Miss. Laina",female,26,0,0,7.93,S
+4,1,1,"Futrelle, Mrs. Jacques Heath",female,35,1,0,53.10,S
+5,0,3,"Allen, Mr. William Henry",male,35,0,0,8.05,S
+6,0,3,"Moran, Mr. James",male,,0,0,8.46,Q
+7,0,1,"McCarthy, Mr. Timothy J",male,54,0,0,51.86,S
+8,0,3,"Palsson, Master. Gosta Leonard",male,2,3,1,21.07,S
+9,1,3,"Johnson, Mrs. Oscar W",female,27,0,2,11.13,S
+10,1,2,"Nasser, Mrs. Nicholas",female,14,1,0,30.07,C
+11,1,3,"Sandstrom, Miss. Marguerite Rut",female,4,1,1,16.70,S
+12,1,1,"Bonnell, Miss. Elizabeth",female,58,0,0,26.55,S
+13,0,3,"Saundercock, Mr. William Henry",male,20,0,0,8.05,S
+14,0,3,"Andersson, Mr. Anders Johan",male,39,1,5,31.27,S
+15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",female,14,0,0,7.85,S
+16,1,2,"Hewlett, Mrs. Mary D",female,55,0,0,16.00,S
+17,0,3,"Rice, Master. Eugene",male,2,4,1,29.12,Q
+18,1,2,"Williams, Mr. Charles Eugene",male,,0,0,13.00,S
+19,0,3,"Vander Planke, Mrs. Julius",female,31,1,0,18.00,S
+20,1,3,"Masselmani, Mrs. Fatima",female,,0,0,7.23,C
+21,0,2,"Fynney, Mr. Joseph J",male,35,0,0,26.00,S
+22,1,2,"Beesley, Mr. Lawrence",male,34,0,0,13.00,S
+23,1,3,"McGowan, Miss. Anna Annie",female,15,0,0,8.03,Q
+24,1,1,"Sloper, Mr. William Thompson",male,28,0,0,35.50,S
+25,0,3,"Palsson, Miss. Torborg Danira",female,8,3,1,21.07,S
+26,1,3,"Asplund, Mrs. Carl Oscar",female,38,1,5,31.39,S
+27,0,3,"Emir, Mr. Farred Chehab",male,,0,0,7.23,C
+28,0,1,"Fortune, Mr. Charles Alexander",male,19,3,2,263.00,S
+29,1,3,"O'Dwyer, Miss. Ellen Nellie",female,,0,0,7.88,Q
+30,0,3,"Todoroff, Mr. Lalio",male,,0,0,7.90,S
+31,0,1,"Uruchurtu, Don. Manuel E",male,40,0,0,27.72,C
+32,1,1,"Spencer, Mrs. William Augustus",female,,1,0,146.52,C
+33,1,3,"Glynn, Miss. Mary Agatha",female,,0,0,7.75,Q
+34,0,2,"Wheadon, Mr. Edward H",male,66,0,0,10.50,S
+35,0,1,"Meyer, Mr. Edgar Joseph",male,28,1,0,82.17,C
+36,0,1,"Holverson, Mr. Alexander Oskar",male,42,1,0,52.00,S
+37,1,3,"Mamee, Mr. Hanna",male,,0,0,7.23,C
+38,0,3,"Cann, Mr. Ernest Charles",male,21,0,0,8.05,S
+39,0,3,"Vander Planke, Miss. Augusta Maria",female,18,2,0,18.00,S
+40,1,3,"Nicola-Yarred, Miss. Jamila",female,14,1,0,11.24,C
+41,0,3,"Ahlin, Mrs. Johan",female,40,1,0,9.48,S
+42,0,2,"Turpin, Mrs. William John Robert",female,27,1,0,21.00,S
+43,0,3,"Kraeff, Mr. Theodor",male,,0,0,7.90,C
+44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",female,3,1,2,41.58,C
+45,1,3,"Devaney, Miss. Margaret Delia",female,19,0,0,7.88,Q
+46,0,3,"Rogers, Mr. William John",male,,0,0,8.05,S
+47,0,3,"Lennon, Mr. Denis",male,,1,0,15.50,Q
+48,1,3,"O'Driscoll, Miss. Bridget",female,,0,0,7.75,Q
+49,0,3,"Samaan, Mr. Youssef",male,,2,0,21.68,C
+50,0,3,"Arnold-Franchi, Mrs. Josef",female,18,1,0,17.80,S
+51,0,3,"Panula, Master. Juha Niilo",male,7,4,1,39.69,S
+52,0,3,"Nosworthy, Mr. Richard Cater",male,21,0,0,7.80,S
+53,1,1,"Harper, Mrs. Henry Sleeper",female,49,1,0,76.73,S
+54,1,2,"Faunthorpe, Mrs. Lizzie",female,29,1,0,26.00,S
+55,0,1,"Ostby, Mr. Engelhart Cornelius",male,65,0,1,61.98,S
+56,1,1,"Woolner, Mr. Hugh",male,,0,0,35.50,S
+57,1,2,"Rugg, Miss. Emily",female,21,0,0,10.50,S
+58,0,3,"Novel, Mr. Mansouer",male,28,0,0,7.90,C
+59,1,2,"West, Miss. Constance Mirium",female,5,1,2,27.75,S
+60,0,3,"Goodwin, Master. William Frederick",male,11,5,2,46.90,S
+61,0,3,"Sirayanian, Mr. Orsen",male,22,0,0,7.23,C
+62,1,1,"Icard, Miss. Amelie",female,38,0,0,80.00,S
+63,0,1,"Harris, Mr. Henry Birkhardt",male,45,1,0,83.48,S
+64,0,3,"Skoog, Master. Harald",male,4,3,2,27.90,S
+65,0,1,"Stewart, Mr. Albert A",male,,0,0,27.72,C
+66,1,3,"Moubarek, Master. Gerios",male,,1,1,15.25,C
+67,1,2,"Nye, Mrs. Elizabeth Ramell",female,29,0,0,10.50,S
+68,0,3,"Crease, Mr. Ernest James",male,54,0,0,7.25,S
+69,1,3,"Andersson, Miss. Erna Alexandra",female,17,4,2,7.93,S
+70,0,3,"Kink, Mr. Vincenz",male,26,2,0,8.66,S
+71,0,2,"Jenkin, Mr. Stephen Curnow",male,32,0,0,10.50,S
+72,0,3,"Goodwin, Miss. Lillian Amy",female,16,5,2,46.90,S
+73,0,2,"Hood, Mr. Ambrose Jr",male,21,0,0,73.50,S
+74,0,3,"Chronopoulos, Mr. Apostolos",male,26,1,0,14.45,C
+75,1,3,"Bing, Mr. Lee",male,32,0,0,56.50,S
+76,0,3,"Moen, Mr. Sigurd Hansen",male,25,0,0,7.65,S
+77,0,3,"Staneff, Mr. Ivan",male,,0,0,7.90,C
+78,0,3,"Moutal, Mr. Rahamin Haim",male,,0,0,8.05,S
+79,1,2,"Caldwell, Master. Alden Gates",male,0.83,0,2,29.00,S
+80,1,3,"Dowdell, Miss. Elizabeth",female,30,0,0,12.48,S
+81,0,3,"Waelens, Mr. Achille",male,22,0,0,9.00,S
+82,1,3,"Sheerlinck, Mr. Jan Baptist",male,29,0,0,9.50,S
+83,1,3,"McDermott, Miss. Delia",female,,0,0,7.75,Q
+84,0,1,"Carrau, Mr. Francisco M",male,28,0,0,47.10,S
+85,1,2,"Ilett, Miss. Bertha",female,17,0,0,10.50,S
+86,1,3,"Baclini, Mrs. Solomon",female,24,0,3,19.26,C
+87,0,3,"Razi, Mr. Raihed",male,,0,0,7.23,C
+88,0,3,"Ford, Mr. William Neal",male,16,1,3,34.38,S
+89,1,1,"Kimball, Mrs. Edwin Nelson Jr",female,45,1,0,52.55,S
+90,0,3,"Bengtsson, Mr. John Viktor",male,26,1,0,7.78,S
+91,0,3,"Caram, Mr. Joseph",male,,1,0,15.25,C
+92,0,3,"Givard, Mr. Hans Kristensen",male,30,0,0,7.83,S
+93,0,1,"Robins, Mr. Alexander A",male,50,1,0,55.44,S
+94,0,3,"Vander Planke, Mr. Leo Edmondus",male,16,2,0,18.00,S
+95,0,3,"Ilieff, Mr. Ylio",male,,0,0,7.90,C
+96,0,1,"Jones, Mr. Charles Cresson",male,46,0,0,26.00,S
+97,0,1,"Snyder, Mrs. John Pillsbury",female,23,1,0,82.27,S
+98,1,1,"Baxter, Mr. Quigg Edmond",male,24,0,1,247.52,C
+99,1,2,"Carbines, Mr. William",male,19,0,0,10.50,S
+100,0,2,"Otter, Mr. Richard",male,39,0,0,13.00,S
